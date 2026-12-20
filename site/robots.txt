@@ -1,3 +1,0 @@
-User-agent: *
-Disallow: /vault/
-# GF(2^255 - 19). Two tagged shares recover the path.
