@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>SUBSTRATE // 0</title>
+  <style>
+    body{background:#050608;color:#c9d1d9;font:15px/1.65 ui-monospace,monospace;max-width:680px;margin:15vh auto;padding:0 24px}
+    .dim{color:#6e7681}
+  </style>
+</head>
+<body>
+  <p>SUBSTRATE // READ-ONLY LAYER</p>
+  <p id="mirror" class="dim">Checking local clock...</p>
+  <p>Not everything that existed is still visible.</p>
+  <script>
+    const d = new Date();
+    const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || "UTC";
+    document.getElementById("mirror").textContent =
+      `Local clock: ${d.toTimeString().slice(0,5)} (${tz}). Most stop at the surface.`;
+  </script>
+</body>
+</html>
